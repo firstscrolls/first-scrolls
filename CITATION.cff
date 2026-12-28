@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use First Scrolls in your work, please cite it as below."
+title: "First Scrolls"
+authors:
+  - given-names: Joe
+    family-names: Dalton
+abstract: >-
+  First Scrolls sets original religious and philosophical texts beside plain English and traces the ideas that run
+  through them. The readers are AI models. Most findings have not been checked by a person.
+keywords:
+  - religious texts
+  - philosophy
+  - original languages
+  - thematic annotation
+  - knowledge graph
+url: "https://firstscrolls.com"
